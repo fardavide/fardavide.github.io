@@ -66,6 +66,13 @@ or manual dispatch and pushes it to this repository's `gh-pages`.
 Aura's support and privacy pages live in `public/aura/` and publish with the portfolio.
 [Support](https://fardavide.dev/aura/support.html) · [Privacy](https://fardavide.dev/aura/privacy.html)
 
+The [feature flag manifest](public/aura/feature-flags.json) publishes at
+<https://fardavide.dev/aura/feature-flags.json>. To change a flag already supported by Aura, set
+its key under `flags` to `true` or `false` and merge the change to `main`. Removing a key restores
+the app's built-in default. Keep `schemaVersion` at `1` for flag edits. The file is public and the
+same values apply to everyone. The changes reach compatible builds after Pages publishes the file
+and Aura refreshes it.
+
 ### Granita
 
 Granita's landing, support, and privacy pages live in `granita/` and use `src/granita.css` for
